@@ -1,0 +1,87 @@
+C:\Users\Ryan Joo\Documents\Programming\web-forum
+├── backend
+|  ├── cmd
+|  |  └── server
+|  |     └── main.go
+|  ├── go.mod
+|  ├── go.sum
+|  └── internal
+|     ├── database
+|     |  └── db.go
+|     ├── handlers
+|     |  ├── comment_handler.go
+|     |  ├── post_handler.go
+|     |  ├── topic_handler.go
+|     |  └── user_handler.go
+|     ├── models
+|     |  ├── comment.go
+|     |  ├── post.go
+|     |  ├── topic.go
+|     |  └── user.go
+|     ├── router
+|     |  └── router.go
+|     └── routes
+|        └── routes.go
+├── frontend
+|  ├── package.json
+|  ├── public
+|  |  ├── favicon.ico
+|  |  ├── images
+|  |  ├── index.html
+|  |  ├── logo.png
+|  |  ├── logo192.png
+|  |  ├── logo512.png
+|  |  ├── manifest.json
+|  |  └── robots.txt
+|  ├── src
+|  |  ├── api
+|  |  |  ├── comments.ts
+|  |  |  ├── posts.ts
+|  |  |  └── topics.ts
+|  |  ├── App.tsx
+|  |  ├── components
+|  |  |  ├── CommentCard.tsx
+|  |  |  ├── CreateCommentForm.tsx
+|  |  |  ├── CreatePostForm.tsx
+|  |  |  ├── CreateTopicForm.tsx
+|  |  |  ├── NavBar.tsx
+|  |  |  ├── PostCard.tsx
+|  |  |  └── TopicCard.tsx
+|  |  ├── css
+|  |  |  ├── App.css
+|  |  |  ├── index.css
+|  |  |  └── NavBar.css
+|  |  ├── index.tsx
+|  |  ├── pages
+|  |  |  ├── Home.tsx
+|  |  |  ├── Login.tsx
+|  |  |  ├── PostPage.tsx
+|  |  |  ├── Profile.tsx
+|  |  |  ├── Register.tsx
+|  |  |  ├── Settings.tsx
+|  |  |  ├── TopicPage.tsx
+|  |  |  └── Topics.tsx
+|  |  ├── react-app-env.d.ts
+|  |  └── types
+|  |     ├── Comment.tsx
+|  |     ├── Post.tsx
+|  |     ├── Topic.tsx
+|  |     └── User.tsx
+|  ├── tsconfig.json
+|  └── yarn.lock
+├── output.txt
+├── package-lock.json
+├── package.json
+├── README.md
+├── sql
+|  ├── ForumClean.sql
+|  ├── ForumComments.sql
+|  ├── ForumPosts.sql
+|  ├── ForumSchema.sql
+|  ├── ForumTopics.sql
+|  └── ForumUsers.sql
+└── yarn.lock
+
+directory: 1998 file: 5035
+
+ignored: directory (123)

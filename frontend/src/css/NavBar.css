@@ -1,0 +1,36 @@
+.navbar {
+    background-color: rgb(36, 36, 36);
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 16px;
+    
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar-links {
+    display: flex;
+}
+
+.nav-link {
+    color: lightgray;
+    font-size: 1.3rem;
+    padding: 0.5rem 1rem;
+    transition: background-color 0.2s;
+}
+
+.nav-link:hover {
+    color: white;
+    background-color: rgb(168, 168, 168);
+}
